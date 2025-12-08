@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="PipelineAttainment" xml:space="preserve">
+    <value>Pipeline Attainment</value>
+    <comment>Display name for Pipeline Attainment control</comment>
+  </data>
+  <data name="PipelineAttainment_Desc" xml:space="preserve">
+    <value>Displays pipeline attainment percentage with goal, revenue, and remaining amounts</value>
+    <comment>Description for Pipeline Attainment control</comment>
+  </data>
+  <data name="GoalAmount_Display_Key" xml:space="preserve">
+    <value>Goal Amount</value>
+    <comment>Display name for goal amount property</comment>
+  </data>
+  <data name="GoalAmount_Desc_Key" xml:space="preserve">
+    <value>The target goal amount for the period (bind to field, or leave empty to use static value)</value>
+    <comment>Description for goal amount property</comment>
+  </data>
+  <data name="StaticGoalAmount_Display_Key" xml:space="preserve">
+    <value>Static Goal Amount</value>
+    <comment>Display name for static goal amount property</comment>
+  </data>
+  <data name="StaticGoalAmount_Desc_Key" xml:space="preserve">
+    <value>Enter a static goal amount value (used when Goal Amount field is not bound)</value>
+    <comment>Description for static goal amount property</comment>
+  </data>
+  <data name="RevenueAmount_Display_Key" xml:space="preserve">
+    <value>Revenue Amount</value>
+    <comment>Display name for revenue amount property</comment>
+  </data>
+  <data name="RevenueAmount_Desc_Key" xml:space="preserve">
+    <value>The actual revenue amount achieved in the period</value>
+    <comment>Description for revenue amount property</comment>
+  </data>
+  <data name="PeriodLabel_Display_Key" xml:space="preserve">
+    <value>Period Label</value>
+    <comment>Display name for period label property</comment>
+  </data>
+  <data name="PeriodLabel_Desc_Key" xml:space="preserve">
+    <value>Label describing the time period (e.g., Q4 2024, Monthly, etc.)</value>
+    <comment>Description for period label property</comment>
+  </data>
+  <data name="StaticPeriodLabel_Display_Key" xml:space="preserve">
+    <value>Static Period Label</value>
+    <comment>Display name for static period label property</comment>
+  </data>
+  <data name="StaticPeriodLabel_Desc_Key" xml:space="preserve">
+    <value>Enter static text for the period label (e.g., "Annual Goal", "Q4 Target"). Used when Period Label field is not bound.</value>
+    <comment>Description for static period label property</comment>
+  </data>
+  <data name="ThemeColor_Display_Key" xml:space="preserve">
+    <value>Theme Color</value>
+    <comment>Display name for theme color property</comment>
+  </data>
+  <data name="ThemeColor_Desc_Key" xml:space="preserve">
+    <value>Choose a predefined color theme for the control</value>
+    <comment>Description for theme color property</comment>
+  </data>
+  <data name="CustomColor_Display_Key" xml:space="preserve">
+    <value>Custom Color</value>
+    <comment>Display name for custom color property</comment>
+  </data>
+  <data name="CustomColor_Desc_Key" xml:space="preserve">
+    <value>Custom hex color code when using Custom theme (e.g., #FF5733)</value>
+    <comment>Description for custom color property</comment>
+  </data>
+  <data name="CardHeight_Display_Key" xml:space="preserve">
+    <value>Card Height (px)</value>
+    <comment>Display name for card height property</comment>
+  </data>
+  <data name="CardHeight_Desc_Key" xml:space="preserve">
+    <value>Set custom height for the card in pixels (default: 280px)</value>
+    <comment>Description for card height property</comment>
+  </data>
+  <data name="Blue_Display_Key" xml:space="preserve">
+    <value>Blue</value>
+    <comment>Blue theme option</comment>
+  </data>
+  <data name="Green_Display_Key" xml:space="preserve">
+    <value>Green</value>
+    <comment>Green theme option</comment>
+  </data>
+  <data name="Red_Display_Key" xml:space="preserve">
+    <value>Red</value>
+    <comment>Red theme option</comment>
+  </data>
+  <data name="Orange_Display_Key" xml:space="preserve">
+    <value>Orange</value>
+    <comment>Orange theme option</comment>
+  </data>
+  <data name="Purple_Display_Key" xml:space="preserve">
+    <value>Purple</value>
+    <comment>Purple theme option</comment>
+  </data>
+  <data name="Custom_Display_Key" xml:space="preserve">
+    <value>Custom</value>
+    <comment>Custom theme option</comment>
+  </data>
+</root>

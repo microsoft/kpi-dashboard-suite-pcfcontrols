@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OpportunitySummary" xml:space="preserve">
+    <value>Opportunity Summary KPI</value>
+    <comment>Display name of the Opportunity Summary control</comment>
+  </data>
+  <data name="OpportunitySummary description" xml:space="preserve">
+    <value>Opportunity dashboard showing won, lost, and open opportunities with configurable time periods</value>
+    <comment>Description of the Opportunity Summary control</comment>
+  </data>
+  <data name="Won_Opportunities_Display_Key" xml:space="preserve">
+    <value>Won Opportunities</value>
+    <comment>Display name for won opportunities property</comment>
+  </data>
+  <data name="Won_Opportunities_Desc_Key" xml:space="preserve">
+    <value>Number of opportunities won in the specified time period</value>
+    <comment>Description for won opportunities property</comment>
+  </data>
+  <data name="Lost_Opportunities_Display_Key" xml:space="preserve">
+    <value>Lost Opportunities</value>
+    <comment>Display name for lost opportunities property</comment>
+  </data>
+  <data name="Lost_Opportunities_Desc_Key" xml:space="preserve">
+    <value>Number of opportunities lost in the specified time period</value>
+    <comment>Description for lost opportunities property</comment>
+  </data>
+  <data name="Open_Opportunities_Display_Key" xml:space="preserve">
+    <value>Open Opportunities</value>
+    <comment>Display name for open opportunities property</comment>
+  </data>
+  <data name="Open_Opportunities_Desc_Key" xml:space="preserve">
+    <value>Number of currently open opportunities</value>
+    <comment>Description for open opportunities property</comment>
+  </data>
+  <data name="Won_Label_Display_Key" xml:space="preserve">
+    <value>Won Label</value>
+    <comment>Display name for won label property</comment>
+  </data>
+  <data name="Won_Label_Desc_Key" xml:space="preserve">
+    <value>Custom label for won opportunities metric</value>
+    <comment>Description for won label property</comment>
+  </data>
+  <data name="Lost_Label_Display_Key" xml:space="preserve">
+    <value>Lost Label</value>
+    <comment>Display name for lost label property</comment>
+  </data>
+  <data name="Lost_Label_Desc_Key" xml:space="preserve">
+    <value>Custom label for lost opportunities metric</value>
+    <comment>Description for lost label property</comment>
+  </data>
+  <data name="Open_Label_Display_Key" xml:space="preserve">
+    <value>Open Label</value>
+    <comment>Display name for open label property</comment>
+  </data>
+  <data name="Open_Label_Desc_Key" xml:space="preserve">
+    <value>Custom label for open opportunities metric</value>
+    <comment>Description for open label property</comment>
+  </data>
+  <data name="Card_Title_Display_Key" xml:space="preserve">
+    <value>Card Title</value>
+    <comment>Display name for card title property</comment>
+  </data>
+  <data name="Card_Title_Desc_Key" xml:space="preserve">
+    <value>Title displayed at the top of the opportunity summary card</value>
+    <comment>Description for card title property</comment>
+  </data>
+  <data name="Time_Period_Label_Display_Key" xml:space="preserve">
+    <value>Time Period Label</value>
+    <comment>Display name for time period label property</comment>
+  </data>
+  <data name="Time_Period_Label_Desc_Key" xml:space="preserve">
+    <value>Label describing the time period for the opportunity data</value>
+    <comment>Description for time period label property</comment>
+  </data>
+  <data name="Color_Theme_Display_Key" xml:space="preserve">
+    <value>Color Theme</value>
+    <comment>Display name for color theme property</comment>
+  </data>
+  <data name="Color_Theme_Desc_Key" xml:space="preserve">
+    <value>Color theme for the card (red, blue, green, orange, purple)</value>
+    <comment>Description for color theme property</comment>
+  </data>
+  <data name="Background_Style_Display_Key" xml:space="preserve">
+    <value>Background Style</value>
+    <comment>Display name for background style property</comment>
+  </data>
+  <data name="Background_Style_Desc_Key" xml:space="preserve">
+    <value>Background styling for the card</value>
+    <comment>Description for background style property</comment>
+  </data>
+  <data name="Style_Gradient" xml:space="preserve">
+    <value>Gradient</value>
+  </data>
+  <data name="Style_White" xml:space="preserve">
+    <value>White Background</value>
+  </data>
+  <data name="Style_Clear" xml:space="preserve">
+    <value>Clear Background</value>
+  </data>
+  <data name="Card_Height_Display_Key" xml:space="preserve">
+    <value>Card Height</value>
+  </data>
+  <data name="Card_Height_Desc_Key" xml:space="preserve">
+    <value>Minimum height of the card in pixels (default: 280)</value>
+  </data>
+</root>

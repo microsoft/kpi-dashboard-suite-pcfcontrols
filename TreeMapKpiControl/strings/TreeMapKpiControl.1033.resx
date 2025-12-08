@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  
+  <!-- Control Display Names -->
+  <data name="TreeMapKpiControl_Display_Key" xml:space="preserve">
+    <value>TreeMap KPI Control</value>
+    <comment>Display name for the TreeMap KPI Control</comment>
+  </data>
+  <data name="TreeMapKpiControl_Desc_Key" xml:space="preserve">
+    <value>Interactive hierarchical visualization control using D3.js TreeMap. Perfect for displaying revenue breakdowns, territory performance, and categorical KPIs with rich interactivity.</value>
+    <comment>Description for the TreeMap KPI Control</comment>
+  </data>
+  
+  <!-- Dataset Properties -->
+  <data name="Dataset_Display_Key" xml:space="preserve">
+    <value>Data Source</value>
+    <comment>Display name for the dataset property</comment>
+  </data>
+  <data name="Dataset_Desc_Key" xml:space="preserve">
+    <value>Data source containing the items to display in the TreeMap visualization</value>
+    <comment>Description for the dataset property</comment>
+  </data>
+  
+  <data name="TreeMapDataSet_Display_Key" xml:space="preserve">
+    <value>TreeMap Data</value>
+    <comment>Display name for the TreeMap dataset</comment>
+  </data>
+  <data name="TreeMapDataSet_Desc_Key" xml:space="preserve">
+    <value>Data structure for TreeMap visualization with name, value, category, and color fields</value>
+    <comment>Description for the TreeMap dataset</comment>
+  </data>
+  
+  <!-- Field Properties -->
+  <data name="Name_Display_Key" xml:space="preserve">
+    <value>Name</value>
+    <comment>Display name for the name field</comment>
+  </data>
+  <data name="Name_Desc_Key" xml:space="preserve">
+    <value>The display name for each item in the TreeMap (e.g., Product Name, Territory, Account)</value>
+    <comment>Description for the name field</comment>
+  </data>
+  
+  <data name="Value_Display_Key" xml:space="preserve">
+    <value>Value</value>
+    <comment>Display name for the value field</comment>
+  </data>
+  <data name="Value_Desc_Key" xml:space="preserve">
+    <value>Numeric value that determines the size of each rectangle (e.g., Revenue, Count, Score)</value>
+    <comment>Description for the value field</comment>
+  </data>
+  
+  <data name="Category_Display_Key" xml:space="preserve">
+    <value>Category</value>
+    <comment>Display name for the category field</comment>
+  </data>
+  <data name="Category_Desc_Key" xml:space="preserve">
+    <value>Optional category for grouping items hierarchically (e.g., Region, Product Type, Department)</value>
+    <comment>Description for the category field</comment>
+  </data>
+  
+  <data name="Color_Display_Key" xml:space="preserve">
+    <value>Color</value>
+    <comment>Display name for the color field</comment>
+  </data>
+  <data name="Color_Desc_Key" xml:space="preserve">
+    <value>Optional custom color for each item (hex color code, e.g., #0078D4). If not provided, colors are assigned automatically.</value>
+    <comment>Description for the color field</comment>
+  </data>
+  
+  <!-- Configuration Properties -->
+  <data name="CardTitle_Display_Key" xml:space="preserve">
+    <value>Card Title</value>
+    <comment>Display name for the card title property</comment>
+  </data>
+  <data name="CardTitle_Desc_Key" xml:space="preserve">
+    <value>Title displayed at the top of the TreeMap KPI card</value>
+    <comment>Description for the card title property</comment>
+  </data>
+  
+  <data name="ColorScheme_Display_Key" xml:space="preserve">
+    <value>Color Scheme</value>
+    <comment>Display name for the color scheme property</comment>
+  </data>
+  <data name="ColorScheme_Desc_Key" xml:space="preserve">
+    <value>Color scheme to use for the TreeMap visualization</value>
+    <comment>Description for the color scheme property</comment>
+  </data>
+  
+  <data name="Microsoft_Display_Key" xml:space="preserve">
+    <value>Microsoft Theme</value>
+    <comment>Display name for Microsoft color theme</comment>
+  </data>
+  <data name="Sequential_Display_Key" xml:space="preserve">
+    <value>Sequential Blues</value>
+    <comment>Display name for sequential color theme</comment>
+  </data>
+  <data name="Categorical_Display_Key" xml:space="preserve">
+    <value>Categorical</value>
+    <comment>Display name for categorical color theme</comment>
+  </data>
+  
+  <data name="ShowLabels_Display_Key" xml:space="preserve">
+    <value>Show Labels</value>
+    <comment>Display name for the show labels property</comment>
+  </data>
+  <data name="ShowLabels_Desc_Key" xml:space="preserve">
+    <value>Display item names on the TreeMap rectangles</value>
+    <comment>Description for the show labels property</comment>
+  </data>
+  
+  <data name="ShowValues_Display_Key" xml:space="preserve">
+    <value>Show Values</value>
+    <comment>Display name for the show values property</comment>
+  </data>
+  <data name="ShowValues_Desc_Key" xml:space="preserve">
+    <value>Display numeric values on the TreeMap rectangles</value>
+    <comment>Description for the show values property</comment>
+  </data>
+  
+  <data name="AnimationDuration_Display_Key" xml:space="preserve">
+    <value>Animation Duration (ms)</value>
+    <comment>Display name for the animation duration property</comment>
+  </data>
+  <data name="AnimationDuration_Desc_Key" xml:space="preserve">
+    <value>Duration of entrance animations in milliseconds (0 = no animation, 1500 = maximum)</value>
+    <comment>Description for the animation duration property</comment>
+  </data>
+  
+  <data name="PaddingInner_Display_Key" xml:space="preserve">
+    <value>Tile Padding</value>
+    <comment>Display name for the padding inner property</comment>
+  </data>
+  <data name="PaddingInner_Desc_Key" xml:space="preserve">
+    <value>Spacing between TreeMap rectangles in pixels</value>
+    <comment>Description for the padding inner property</comment>
+  </data>
+  
+  <data name="MinTileSize_Display_Key" xml:space="preserve">
+    <value>Minimum Tile Size</value>
+    <comment>Display name for the minimum tile size property</comment>
+  </data>
+  <data name="MinTileSize_Desc_Key" xml:space="preserve">
+    <value>Minimum area (in pixels²) for displaying a tile. Smaller items will be hidden to improve readability.</value>
+    <comment>Description for the minimum tile size property</comment>
+  </data>
+</root>

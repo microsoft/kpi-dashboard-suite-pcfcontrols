@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<manifest>
+  <control namespace="BillWhalen.Controls" constructor="PipelineAttainment" version="5.3.0" display-name-key="PipelineAttainment" description-key="PipelineAttainment_Desc" control-type="standard" api-version="1.3.18">
+    <property name="goalAmount" display-name-key="GoalAmount_Display_Key" description-key="GoalAmount_Desc_Key" of-type-group="numbers" usage="bound" required="false"/>
+    <property name="staticGoalAmount" display-name-key="StaticGoalAmount_Display_Key" description-key="StaticGoalAmount_Desc_Key" of-type="Decimal" usage="input" required="false"/>
+    <property name="revenueAmount" display-name-key="RevenueAmount_Display_Key" description-key="RevenueAmount_Desc_Key" of-type-group="numbers" usage="bound" required="true"/>
+    <property name="periodLabel" display-name-key="PeriodLabel_Display_Key" description-key="PeriodLabel_Desc_Key" of-type="SingleLine.Text" usage="bound" required="false"/>
+    <property name="staticPeriodLabel" display-name-key="StaticPeriodLabel_Display_Key" description-key="StaticPeriodLabel_Desc_Key" of-type="SingleLine.Text" usage="input" required="false"/>
+    <property name="themeColor" display-name-key="ThemeColor_Display_Key" description-key="ThemeColor_Desc_Key" of-type="Enum" usage="input" required="false">
+      <value name="Blue" display-name-key="Blue_Display_Key">Blue</value>
+      <value name="Green" display-name-key="Green_Display_Key">Green</value>
+      <value name="Red" display-name-key="Red_Display_Key">Red</value>
+      <value name="Orange" display-name-key="Orange_Display_Key">Orange</value>
+      <value name="Purple" display-name-key="Purple_Display_Key">Purple</value>
+      <value name="Custom" display-name-key="Custom_Display_Key">Custom</value>
+    </property>
+    <property name="customColor" display-name-key="CustomColor_Display_Key" description-key="CustomColor_Desc_Key" of-type="SingleLine.Text" usage="input" required="false"/>
+    <property name="cardHeight" display-name-key="CardHeight_Display_Key" description-key="CardHeight_Desc_Key" of-type="Whole.None" usage="input" required="false" default-value="150"/>
+    <type-group name="numbers">
+      <type>Whole.None</type>
+      <type>Currency</type>
+      <type>Decimal</type>
+      <type>FP</type>
+    </type-group>
+    <resources>
+      <code path="bundle.js" order="1"/>
+      <css path="css/PipelineAttainment.css" order="1"/>
+      <resx path="strings/PipelineAttainment.1033.resx" version="1.0.0"/>
+    </resources>
+    <feature-usage/>
+    <built-by name="pac" version="1.50.1"/>
+  </control>
+</manifest>

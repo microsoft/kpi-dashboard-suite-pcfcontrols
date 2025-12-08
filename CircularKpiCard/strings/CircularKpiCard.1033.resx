@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  
+  <!-- Control Display Names -->
+  <data name="Circular_KPI_Card_Display_Key" xml:space="preserve">
+    <value>Circular KPI Card</value>
+    <comment>Display name for the Circular KPI Card control</comment>
+  </data>
+  <data name="Circular_KPI_Card_Desc_Key" xml:space="preserve">
+    <value>A professional circular progress KPI card similar to Salesforce dashboard widgets</value>
+    <comment>Description for the Circular KPI Card control</comment>
+  </data>
+  
+  <!-- Property Display Names -->
+  <data name="Card_Title_Display_Key" xml:space="preserve">
+    <value>Card Title</value>
+    <comment>Display name for the card title property</comment>
+  </data>
+  <data name="Card_Title_Desc_Key" xml:space="preserve">
+    <value>The main title displayed at the top of the card</value>
+    <comment>Description for the card title property</comment>
+  </data>
+  
+  <data name="Current_Value_Display_Key" xml:space="preserve">
+    <value>Current Value</value>
+    <comment>Display name for the current value property</comment>
+  </data>
+  <data name="Current_Value_Desc_Key" xml:space="preserve">
+    <value>The current numeric value to display in the center of the circle</value>
+    <comment>Description for the current value property</comment>
+  </data>
+  
+  <data name="Target_Value_Display_Key" xml:space="preserve">
+    <value>Target Value</value>
+    <comment>Display name for the target value property</comment>
+  </data>
+  <data name="Target_Value_Desc_Key" xml:space="preserve">
+    <value>The target value used to calculate progress percentage</value>
+    <comment>Description for the target value property</comment>
+  </data>
+  
+  <data name="Progress_Percentage_Display_Key" xml:space="preserve">
+    <value>Progress Percentage</value>
+    <comment>Display name for the progress percentage property</comment>
+  </data>
+  <data name="Progress_Percentage_Desc_Key" xml:space="preserve">
+    <value>Override progress percentage (0-100) if not calculated from current/target values</value>
+    <comment>Description for the progress percentage property</comment>
+  </data>
+  
+  <data name="Display_Format_Display_Key" xml:space="preserve">
+    <value>Display Format</value>
+    <comment>Display name for the display format property</comment>
+  </data>
+  <data name="Display_Format_Desc_Key" xml:space="preserve">
+    <value>How to format the displayed value (number, currency, or percentage)</value>
+    <comment>Description for the display format property</comment>
+  </data>
+  
+  <!-- Activity Properties -->
+  <data name="Activity_Type1_Display_Key" xml:space="preserve">
+    <value>Activity Type 1</value>
+    <comment>Display name for activity type 1 property</comment>
+  </data>
+  <data name="Activity_Type1_Desc_Key" xml:space="preserve">
+    <value>Label for the first activity breakdown item</value>
+    <comment>Description for activity type 1 property</comment>
+  </data>
+  
+  <data name="Activity_Count1_Display_Key" xml:space="preserve">
+    <value>Activity Count 1</value>
+    <comment>Display name for activity count 1 property</comment>
+  </data>
+  <data name="Activity_Count1_Desc_Key" xml:space="preserve">
+    <value>Numeric value for the first activity breakdown item</value>
+    <comment>Description for activity count 1 property</comment>
+  </data>
+  
+  <data name="Activity_Color1_Display_Key" xml:space="preserve">
+    <value>Activity Color 1</value>
+    <comment>Display name for activity color 1 property</comment>
+  </data>
+  <data name="Activity_Color1_Desc_Key" xml:space="preserve">
+    <value>Color indicator for the first activity breakdown item</value>
+    <comment>Description for activity color 1 property</comment>
+  </data>
+  
+  <data name="Activity_Type2_Display_Key" xml:space="preserve">
+    <value>Activity Type 2</value>
+    <comment>Display name for activity type 2 property</comment>
+  </data>
+  <data name="Activity_Type2_Desc_Key" xml:space="preserve">
+    <value>Label for the second activity breakdown item</value>
+    <comment>Description for activity type 2 property</comment>
+  </data>
+  
+  <data name="Activity_Count2_Display_Key" xml:space="preserve">
+    <value>Activity Count 2</value>
+    <comment>Display name for activity count 2 property</comment>
+  </data>
+  <data name="Activity_Count2_Desc_Key" xml:space="preserve">
+    <value>Numeric value for the second activity breakdown item</value>
+    <comment>Description for activity count 2 property</comment>
+  </data>
+  
+  <data name="Activity_Color2_Display_Key" xml:space="preserve">
+    <value>Activity Color 2</value>
+    <comment>Display name for activity color 2 property</comment>
+  </data>
+  <data name="Activity_Color2_Desc_Key" xml:space="preserve">
+    <value>Color indicator for the second activity breakdown item</value>
+    <comment>Description for activity color 2 property</comment>
+  </data>
+  
+  <!-- Styling Properties -->
+  <data name="Card_Height_Display_Key" xml:space="preserve">
+    <value>Card Height</value>
+    <comment>Display name for the card height property</comment>
+  </data>
+  <data name="Card_Height_Desc_Key" xml:space="preserve">
+    <value>Minimum height of the card in pixels</value>
+    <comment>Description for the card height property</comment>
+  </data>
+  
+  <data name="Primary_Color_Display_Key" xml:space="preserve">
+    <value>Primary Color</value>
+    <comment>Display name for the primary color property</comment>
+  </data>
+  <data name="Primary_Color_Desc_Key" xml:space="preserve">
+    <value>Primary color for the progress circle and accents</value>
+    <comment>Description for the primary color property</comment>
+  </data>
+  
+  <data name="Background_Color_Display_Key" xml:space="preserve">
+    <value>Background Color</value>
+    <comment>Display name for the background color property</comment>
+  </data>
+  <data name="Background_Color_Desc_Key" xml:space="preserve">
+    <value>Background color of the card</value>
+    <comment>Description for the background color property</comment>
+  </data>
+  
+  <data name="Show_Activity_Breakdown_Display_Key" xml:space="preserve">
+    <value>Show Activity Breakdown</value>
+    <comment>Display name for the show activity breakdown property</comment>
+  </data>
+  <data name="Show_Activity_Breakdown_Desc_Key" xml:space="preserve">
+    <value>Whether to display the activity breakdown section</value>
+    <comment>Description for the show activity breakdown property</comment>
+  </data>
+  
+  <!-- Format Options -->
+  <data name="Format_Number_Display_Key" xml:space="preserve">
+    <value>Number</value>
+    <comment>Display name for number format option</comment>
+  </data>
+  
+  <data name="Format_Currency_Display_Key" xml:space="preserve">
+    <value>Currency</value>
+    <comment>Display name for currency format option</comment>
+  </data>
+  
+  <data name="Format_Percentage_Display_Key" xml:space="preserve">
+    <value>Percentage</value>
+    <comment>Display name for percentage format option</comment>
+  </data>
+</root>

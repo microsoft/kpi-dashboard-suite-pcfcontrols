@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<manifest>
+  <control namespace="BillWhalen.Controls" constructor="OpportunitySummary" version="1.0.0" display-name-key="OpportunitySummary" description-key="OpportunitySummary description" control-type="standard" api-version="1.3.18">
+    <external-service-usage enabled="false"/>
+    <type-group name="numbers">
+      <type>Whole.None</type>
+      <type>Currency</type>
+      <type>FP</type>
+      <type>Decimal</type>
+    </type-group>
+    <property name="wonOpportunities" display-name-key="Won_Opportunities_Display_Key" description-key="Won_Opportunities_Desc_Key" of-type-group="numbers" usage="bound" required="true"/>
+    <property name="lostOpportunities" display-name-key="Lost_Opportunities_Display_Key" description-key="Lost_Opportunities_Desc_Key" of-type-group="numbers" usage="bound" required="true"/>
+    <property name="openOpportunities" display-name-key="Open_Opportunities_Display_Key" description-key="Open_Opportunities_Desc_Key" of-type-group="numbers" usage="bound" required="true"/>
+    <property name="wonLabel" display-name-key="Won_Label_Display_Key" description-key="Won_Label_Desc_Key" of-type="SingleLine.Text" usage="input" required="false" default-value="WON OPPS"/>
+    <property name="lostLabel" display-name-key="Lost_Label_Display_Key" description-key="Lost_Label_Desc_Key" of-type="SingleLine.Text" usage="input" required="false" default-value="LOST OPPS"/>
+    <property name="openLabel" display-name-key="Open_Label_Display_Key" description-key="Open_Label_Desc_Key" of-type="SingleLine.Text" usage="input" required="false" default-value="OPEN OPPS"/>
+    <property name="cardTitle" display-name-key="Card_Title_Display_Key" description-key="Card_Title_Desc_Key" of-type="SingleLine.Text" usage="input" required="false" default-value="Opportunity Summary"/>
+    <property name="timePeriodLabel" display-name-key="Time_Period_Label_Display_Key" description-key="Time_Period_Label_Desc_Key" of-type="SingleLine.Text" usage="input" required="false" default-value="Last 12 Months"/>
+    <property name="colorTheme" display-name-key="Color_Theme_Display_Key" description-key="Color_Theme_Desc_Key" of-type="SingleLine.Text" usage="input" required="false" default-value="green"/>
+    <property name="backgroundStyle" display-name-key="Background_Style_Display_Key" description-key="Background_Style_Desc_Key" of-type="Enum" usage="input" required="false" default-value="gradient">
+      <value name="gradient" display-name-key="Style_Gradient">gradient</value>
+      <value name="white" display-name-key="Style_White">white</value>
+      <value name="clear" display-name-key="Style_Clear">clear</value>
+    </property>
+    <property name="cardHeight" display-name-key="Card_Height_Display_Key" description-key="Card_Height_Desc_Key" of-type="Whole.None" usage="input" required="false" default-value="150"/>
+    <resources>
+      <code path="bundle.js" order="1"/>
+      <css path="css/OpportunitySummary.css" order="1"/>
+      <resx path="strings/OpportunitySummary.1033.resx" version="1.0.0"/>
+    </resources>
+    <feature-usage/>
+    <built-by name="pac" version="1.50.1"/>
+  </control>
+</manifest>
