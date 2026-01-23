@@ -7,6 +7,8 @@
 
 A professional suite of **7 Power Apps Component Framework (PCF) controls** designed for creating stunning KPI dashboards in model-driven apps. Built with TypeScript and modern web technologies, featuring responsive design, professional styling, and D3.js-powered visualizations.
 
+Download solution file here - https://github.com/microsoft/kpi-dashboard-suite-pcfcontrols/releases/tag/1.0.1
+
 ---
 
 ## 🎯 Controls Overview
