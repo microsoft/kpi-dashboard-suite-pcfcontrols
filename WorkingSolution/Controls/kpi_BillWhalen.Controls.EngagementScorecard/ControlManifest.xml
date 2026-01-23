@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<manifest>
+  <control namespace="BillWhalen.Controls" constructor="EngagementScorecard" version="1.0.0" display-name-key="EngagementScorecard" description-key="EngagementScorecard description" control-type="standard" api-version="1.3.18">
+    <external-service-usage enabled="false"/>
+    <type-group name="numbers">
+      <type>Whole.None</type>
+      <type>Currency</type>
+      <type>FP</type>
+      <type>Decimal</type>
+    </type-group>
+    <property name="metric1Value" display-name-key="Metric1_Value_Display_Key" description-key="Metric1_Value_Desc_Key" of-type-group="numbers" usage="bound" required="true"/>
+    <property name="metric2Value" display-name-key="Metric2_Value_Display_Key" description-key="Metric2_Value_Desc_Key" of-type-group="numbers" usage="bound" required="true"/>
+    <property name="metric3Value" display-name-key="Metric3_Value_Display_Key" description-key="Metric3_Value_Desc_Key" of-type-group="numbers" usage="bound" required="true"/>
+    <property name="metric1Label" display-name-key="Metric1_Label_Display_Key" description-key="Metric1_Label_Desc_Key" of-type="SingleLine.Text" usage="input" required="false" default-value="Interactions"/>
+    <property name="metric2Label" display-name-key="Metric2_Label_Display_Key" description-key="Metric2_Label_Desc_Key" of-type="SingleLine.Text" usage="input" required="false" default-value="Response Rate"/>
+    <property name="metric3Label" display-name-key="Metric3_Label_Display_Key" description-key="Metric3_Label_Desc_Key" of-type="SingleLine.Text" usage="input" required="false" default-value="Satisfaction"/>
+    <property name="scoringMethod" display-name-key="Scoring_Method_Display_Key" description-key="Scoring_Method_Desc_Key" of-type="Enum" usage="input" required="false" default-value="weighted">
+      <value name="weighted" display-name-key="Scoring_Weighted">weighted</value>
+      <value name="average" display-name-key="Scoring_Average">average</value>
+      <value name="sum" display-name-key="Scoring_Sum">sum</value>
+    </property>
+    <property name="metric1Weight" display-name-key="Metric1_Weight_Display_Key" description-key="Metric1_Weight_Desc_Key" of-type="FP" usage="input" required="false" default-value="0.4"/>
+    <property name="metric2Weight" display-name-key="Metric2_Weight_Display_Key" description-key="Metric2_Weight_Desc_Key" of-type="FP" usage="input" required="false" default-value="0.3"/>
+    <property name="metric3Weight" display-name-key="Metric3_Weight_Display_Key" description-key="Metric3_Weight_Desc_Key" of-type="FP" usage="input" required="false" default-value="0.3"/>
+    <property name="scorecardTitle" display-name-key="Scorecard_Title_Display_Key" description-key="Scorecard_Title_Desc_Key" of-type="SingleLine.Text" usage="input" required="false" default-value="Engagement Score"/>
+    <property name="scoreFormat" display-name-key="Score_Format_Display_Key" description-key="Score_Format_Desc_Key" of-type="Enum" usage="input" required="false" default-value="number">
+      <value name="number" display-name-key="Format_Number">number</value>
+      <value name="percentage" display-name-key="Format_Percentage">percentage</value>
+    </property>
+    <property name="colorTheme" display-name-key="Color_Theme_Display_Key" description-key="Color_Theme_Desc_Key" of-type="SingleLine.Text" usage="input" required="false" default-value="blue"/>
+    <property name="backgroundStyle" display-name-key="Background_Style_Display_Key" description-key="Background_Style_Desc_Key" of-type="Enum" usage="input" required="false" default-value="gradient">
+      <value name="gradient" display-name-key="Style_Gradient">gradient</value>
+      <value name="white" display-name-key="Style_White">white</value>
+      <value name="clear" display-name-key="Style_Clear">clear</value>
+    </property>
+    <property name="cardHeight" display-name-key="Card_Height_Display_Key" description-key="Card_Height_Desc_Key" of-type="Whole.None" usage="input" required="false" default-value="150"/>
+    <resources>
+      <code path="bundle.js" order="1"/>
+      <css path="css/EngagementScorecard.css" order="1"/>
+      <resx path="strings/EngagementScorecard.1033.resx" version="1.0.0"/>
+    </resources>
+    <feature-usage/>
+    <built-by name="pac" version="1.50.1"/>
+  </control>
+</manifest>

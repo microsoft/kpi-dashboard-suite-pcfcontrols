@@ -1,0 +1,16 @@
+{
+    "outDir": "./out/controls",
+    "controls": [
+        "KpiStatControl",
+        "TripleKpiCard", 
+        "EngagementScorecard",
+        "OpportunitySummary",
+        "PipelineAttainment",
+        "CircularKpiCard",
+        "KpiStatControlDemo",
+        "TripleKpiCardDemo",
+        "EngagementScorecardDemo",
+        "OpportunitySummaryDemo",
+        "CircularKpiCardDemo"
+    ]
+}

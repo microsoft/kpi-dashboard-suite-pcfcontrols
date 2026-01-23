@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Entities />
+  <Roles />
+  <Workflows />
+  <FieldSecurityProfiles />
+  <Templates />
+  <EntityMaps />
+  <EntityRelationships />
+  <OrganizationSettings />
+  <optionsets />
+  <CustomControls>
+    <CustomControl>
+      <Name>kpi_BillWhalen.Controls.EngagementScorecard</Name>
+      <FileName>/Controls/kpi_BillWhalen.Controls.EngagementScorecard/ControlManifest.xml</FileName>
+    </CustomControl>
+    <CustomControl>
+      <Name>kpi_BillWhalen.Controls.KpiStatControl</Name>
+      <FileName>/Controls/kpi_BillWhalen.Controls.KpiStatControl/ControlManifest.xml</FileName>
+    </CustomControl>
+    <CustomControl>
+      <Name>kpi_BillWhalen.Controls.OpportunitySummary</Name>
+      <FileName>/Controls/kpi_BillWhalen.Controls.OpportunitySummary/ControlManifest.xml</FileName>
+    </CustomControl>
+    <CustomControl>
+      <Name>kpi_BillWhalen.Controls.PipelineAttainment</Name>
+      <FileName>/Controls/kpi_BillWhalen.Controls.PipelineAttainment/ControlManifest.xml</FileName>
+    </CustomControl>
+    <CustomControl>
+      <Name>kpi_BillWhalen.Controls.TripleKpiCard</Name>
+      <FileName>/Controls/kpi_BillWhalen.Controls.TripleKpiCard/ControlManifest.xml</FileName>
+    </CustomControl>
+    <CustomControl>
+      <Name>kpi_BillWhalen.Controls.CircularKpiCard</Name>
+      <FileName>/Controls/kpi_BillWhalen.Controls.CircularKpiCard/ControlManifest.xml</FileName>
+    </CustomControl>
+    <CustomControl>
+      <Name>kpi_BillWhalen.Controls.TreeMapKpiControl</Name>
+      <FileName>/Controls/kpi_BillWhalen.Controls.TreeMapKpiControl/ControlManifest.xml</FileName>
+    </CustomControl>
+    <CustomControl>
+      <Name>kpi_BillWhalen.Controls.KpiStatControlDemo</Name>
+      <FileName>/Controls/kpi_BillWhalen.Controls.KpiStatControlDemo/ControlManifest.xml</FileName>
+    </CustomControl>
+    <CustomControl>
+      <Name>kpi_BillWhalen.Controls.CircularKpiCardDemo</Name>
+      <FileName>/Controls/kpi_BillWhalen.Controls.CircularKpiCardDemo/ControlManifest.xml</FileName>
+    </CustomControl>
+    <CustomControl>
+      <Name>kpi_BillWhalen.Controls.TripleKpiCardDemo</Name>
+      <FileName>/Controls/kpi_BillWhalen.Controls.TripleKpiCardDemo/ControlManifest.xml</FileName>
+    </CustomControl>
+    <CustomControl>
+      <Name>kpi_BillWhalen.Controls.EngagementScorecardDemo</Name>
+      <FileName>/Controls/kpi_BillWhalen.Controls.EngagementScorecardDemo/ControlManifest.xml</FileName>
+    </CustomControl>
+    <CustomControl>
+      <Name>kpi_BillWhalen.Controls.OpportunitySummaryDemo</Name>
+      <FileName>/Controls/kpi_BillWhalen.Controls.OpportunitySummaryDemo/ControlManifest.xml</FileName>
+    </CustomControl>
+  </CustomControls>
+  <SolutionPluginAssemblies />
+  <EntityDataProviders />
+  <Languages>
+    <Language>1033</Language>
+  </Languages>
+</ImportExportXml>

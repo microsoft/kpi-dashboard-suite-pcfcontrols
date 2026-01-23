@@ -1,0 +1,200 @@
+/* Opportunity Summary Control Styles */
+
+.opportunity-summary {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #4ade80 0%, #22c55e 100%);
+    color: white;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    min-height: 150px;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.opportunity-summary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.05);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.opportunity-summary:hover::before {
+    opacity: 1;
+}
+
+.opportunity-summary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+}
+
+/* Header section */
+.opportunity-header {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.opportunity-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 4px 0;
+    opacity: 0.95;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.opportunity-period {
+    font-size: 12px;
+    opacity: 0.8;
+    margin: 0;
+    font-weight: 400;
+}
+
+/* Metrics grid */
+.opportunity-metrics {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    flex: 1;
+}
+
+.opportunity-metric {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    transition: all 0.2s ease;
+}
+
+.opportunity-metric:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: scale(1.02);
+}
+
+.metric-value {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+    line-height: 1;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.metric-label {
+    font-size: 11px;
+    font-weight: 500;
+    margin: 0;
+    opacity: 0.9;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+/* Color themes */
+.opportunity-summary.theme-red {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+.opportunity-summary.theme-blue {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+}
+
+.opportunity-summary.theme-green {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.opportunity-summary.theme-orange {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+.opportunity-summary.theme-purple {
+    background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+}
+
+/* Background styles */
+.opportunity-summary.bg-white {
+    background: #ffffff;
+    color: #1f2937;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.opportunity-summary.bg-white .opportunity-metric {
+    background: rgba(0, 0, 0, 0.04);
+}
+
+.opportunity-summary.bg-white .opportunity-metric:hover {
+    background: rgba(0, 0, 0, 0.08);
+}
+
+.opportunity-summary.bg-clear {
+    background: rgba(255, 255, 255, 0.1);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .opportunity-summary {
+        padding: 16px;
+        min-height: 150px;
+    }
+    
+    .metric-value {
+        font-size: 24px;
+    }
+    
+    .opportunity-title {
+        font-size: 14px;
+    }
+}
+
+/* Win/Loss specific styling */
+.opportunity-metric.won {
+    border-left: 3px solid #22c55e;
+}
+
+.opportunity-metric.lost {
+    border-left: 3px solid #ef4444;
+}
+
+.opportunity-metric.open {
+    border-left: 3px solid #3b82f6;
+}
+
+/* Loading state */
+.opportunity-summary.loading {
+    opacity: 0.7;
+}
+
+.opportunity-summary.loading .metric-value {
+    background: linear-gradient(90deg, rgba(255,255,255,0.3) 25%, rgba(255,255,255,0.5) 50%, rgba(255,255,255,0.3) 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+    border-radius: 4px;
+}
+
+@keyframes loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* Error state */
+.opportunity-summary.error {
+    border: 2px solid #ef4444;
+}
+
+.opportunity-summary.error .metric-value {
+    color: #fca5a5;
+}

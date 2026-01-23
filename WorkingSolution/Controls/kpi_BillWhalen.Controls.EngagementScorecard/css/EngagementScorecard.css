@@ -1,0 +1,416 @@
+/* Engagement Scorecard Control Styles */
+
+.engagement-scorecard {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    min-height: 150px;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.engagement-scorecard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.05);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.engagement-scorecard:hover::before {
+    opacity: 1;
+}
+
+/* Header Section */
+.scorecard-header {
+    margin-bottom: 20px;
+}
+
+.scorecard-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    text-align: center;
+    opacity: 0.95;
+    letter-spacing: 0.5px;
+}
+
+/* Main Score Section */
+.score-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+.score-value {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 8px;
+    text-align: center;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(45deg, #ffffff, #f0f0ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.score-label {
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    opacity: 0.9;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+/* Metrics Section */
+.metrics-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.metric-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px 12px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.metric-item:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+}
+
+.metric-value {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 6px;
+    text-align: center;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.metric-label {
+    font-size: 11px;
+    font-weight: 500;
+    text-align: center;
+    opacity: 0.85;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    line-height: 1.2;
+}
+
+/* Color Themes */
+.engagement-scorecard.theme-blue {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.engagement-scorecard.theme-green {
+    background: linear-gradient(135deg, #26d0ce 0%, #1a9850 100%);
+}
+
+.engagement-scorecard.theme-orange {
+    background: linear-gradient(135deg, #ff9500 0%, #ff5722 100%);
+}
+
+.engagement-scorecard.theme-purple {
+    background: linear-gradient(135deg, #9333ea 0%, #7c3aed 100%);
+}
+
+.engagement-scorecard.theme-red {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+}
+
+/* Background Styles */
+.engagement-scorecard.bg-white {
+    background: white;
+    color: #333;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.engagement-scorecard.bg-white .score-section {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+}
+
+.engagement-scorecard.bg-white .metric-item {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    color: #495057;
+}
+
+.engagement-scorecard.bg-white .metric-item:hover {
+    background: #e9ecef;
+}
+
+.engagement-scorecard.bg-white .score-value {
+    color: #2c3e50;
+    text-shadow: none;
+    background: linear-gradient(45deg, #2c3e50, #3498db);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.engagement-scorecard.bg-white .score-label,
+.engagement-scorecard.bg-white .scorecard-title {
+    color: #6c757d;
+}
+
+.engagement-scorecard.bg-white .metric-value {
+    color: #2c3e50;
+    text-shadow: none;
+}
+
+.engagement-scorecard.bg-white .metric-label {
+    color: #6c757d;
+}
+
+.engagement-scorecard.bg-clear {
+    background: transparent;
+    color: #333;
+    border: none;
+    box-shadow: none;
+}
+
+.engagement-scorecard.bg-clear .score-section {
+    background: rgba(248, 249, 250, 0.9);
+    border: 1px solid rgba(233, 236, 239, 0.5);
+    color: #333;
+}
+
+.engagement-scorecard.bg-clear .metric-item {
+    background: rgba(248, 249, 250, 0.8);
+    border: 1px solid rgba(233, 236, 239, 0.5);
+    color: #495057;
+}
+
+.engagement-scorecard.bg-clear .score-value {
+    color: #2c3e50;
+    text-shadow: none;
+    background: linear-gradient(45deg, #2c3e50, #3498db);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.engagement-scorecard.bg-clear .score-label,
+.engagement-scorecard.bg-clear .scorecard-title {
+    color: #6c757d;
+}
+
+.engagement-scorecard.bg-clear .metric-value {
+    color: #2c3e50;
+    text-shadow: none;
+}
+
+.engagement-scorecard.bg-clear .metric-label {
+    color: #6c757d;
+}
+
+.engagement-scorecard.bg-clear::before {
+    display: none;
+}
+
+/* Theme-specific text colors for white/clear backgrounds */
+.engagement-scorecard.bg-white.theme-blue .score-value,
+.engagement-scorecard.bg-clear.theme-blue .score-value {
+    background: linear-gradient(45deg, #2563eb, #3b82f6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.engagement-scorecard.bg-white.theme-green .score-value,
+.engagement-scorecard.bg-clear.theme-green .score-value {
+    background: linear-gradient(45deg, #16a34a, #22c55e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.engagement-scorecard.bg-white.theme-orange .score-value,
+.engagement-scorecard.bg-clear.theme-orange .score-value {
+    background: linear-gradient(45deg, #ea580c, #f97316);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.engagement-scorecard.bg-white.theme-purple .score-value,
+.engagement-scorecard.bg-clear.theme-purple .score-value {
+    background: linear-gradient(45deg, #9333ea, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.engagement-scorecard.bg-white.theme-red .score-value,
+.engagement-scorecard.bg-clear.theme-red .score-value {
+    background: linear-gradient(45deg, #dc2626, #ef4444);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .engagement-scorecard {
+        min-height: 260px;
+        padding: 20px;
+    }
+    
+    .score-value {
+        font-size: 36px;
+    }
+    
+    .metric-value {
+        font-size: 20px;
+    }
+    
+    .metrics-section {
+        gap: 12px;
+    }
+    
+    .metric-item {
+        padding: 12px 8px;
+    }
+    
+    .scorecard-title {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .engagement-scorecard {
+        min-height: 150px;
+        padding: 16px;
+    }
+    
+    .score-section {
+        padding: 16px;
+        margin-bottom: 20px;
+    }
+    
+    .score-value {
+        font-size: 32px;
+    }
+    
+    .metric-value {
+        font-size: 18px;
+    }
+    
+    .metrics-section {
+        gap: 10px;
+    }
+    
+    .metric-item {
+        padding: 10px 6px;
+    }
+    
+    .metric-label {
+        font-size: 10px;
+    }
+    
+    .scorecard-title {
+        font-size: 15px;
+        margin-bottom: 16px;
+    }
+}
+
+/* Score Level Indicators */
+.score-section[data-level="excellent"] .score-value {
+    color: #10b981;
+}
+
+.score-section[data-level="good"] .score-value {
+    color: #3b82f6;
+}
+
+.score-section[data-level="fair"] .score-value {
+    color: #f59e0b;
+}
+
+.score-section[data-level="needs-improvement"] .score-value {
+    color: #ef4444;
+}
+
+/* Animation for score updates */
+.score-value {
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.metric-value {
+    transition: all 0.3s ease;
+}
+
+/* Loading state */
+.engagement-scorecard.loading {
+    opacity: 0.7;
+}
+
+.engagement-scorecard.loading .score-value::after {
+    content: '...';
+    animation: dots 1.5s steps(5, end) infinite;
+}
+
+@keyframes dots {
+    0%, 20% {
+        color: rgba(255,255,255,0);
+        text-shadow: .25em 0 0 rgba(255,255,255,0), .5em 0 0 rgba(255,255,255,0);
+    }
+    40% {
+        color: white;
+        text-shadow: .25em 0 0 rgba(255,255,255,0), .5em 0 0 rgba(255,255,255,0);
+    }
+    60% {
+        text-shadow: .25em 0 0 white, .5em 0 0 rgba(255,255,255,0);
+    }
+    80%, 100% {
+        text-shadow: .25em 0 0 white, .5em 0 0 white;
+    }
+}
+
+/* Accessibility improvements */
+.engagement-scorecard:focus-within {
+    outline: 2px solid rgba(255, 255, 255, 0.5);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .engagement-scorecard,
+    .engagement-scorecard::before,
+    .metric-item,
+    .score-value,
+    .metric-value {
+        transition: none;
+    }
+    
+    .engagement-scorecard.loading .score-value::after {
+        animation: none;
+    }
+}

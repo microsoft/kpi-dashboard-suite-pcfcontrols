@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="KPI_Value_Display_Key" xml:space="preserve">
+    <value>KPI Value</value>
+    <comment>Display name for the KPI value property</comment>
+  </data>
+  <data name="KPI_Value_Desc_Key" xml:space="preserve">
+    <value>The numerical value to display as the main KPI statistic</value>
+    <comment>Description for the KPI value property</comment>
+  </data>
+  <data name="KPI_Label_Display_Key" xml:space="preserve">
+    <value>KPI Label</value>
+    <comment>Display name for the KPI label property</comment>
+  </data>
+  <data name="KPI_Label_Desc_Key" xml:space="preserve">
+    <value>The text label to display above the KPI value</value>
+    <comment>Description for the KPI label property</comment>
+  </data>
+  <data name="KPI_Format_Display_Key" xml:space="preserve">
+    <value>Format Type</value>
+    <comment>Display name for the KPI format property</comment>
+  </data>
+  <data name="KPI_Format_Desc_Key" xml:space="preserve">
+    <value>How to format the KPI value (number, currency, or percentage)</value>
+    <comment>Description for the KPI format property</comment>
+  </data>
+  <data name="Show_Trend_Display_Key" xml:space="preserve">
+    <value>Show Trend</value>
+    <comment>Display name for the show trend property</comment>
+  </data>
+  <data name="Show_Trend_Desc_Key" xml:space="preserve">
+    <value>Whether to display trend indicators with the KPI</value>
+    <comment>Description for the show trend property</comment>
+  </data>
+  <data name="Trend_Value_Display_Key" xml:space="preserve">
+    <value>Trend Value</value>
+    <comment>Display name for the trend value property</comment>
+  </data>
+  <data name="Trend_Value_Desc_Key" xml:space="preserve">
+    <value>The trend value to compare against (for trend indicators)</value>
+    <comment>Description for the trend value property</comment>
+  </data>
+  <data name="Custom_Color_Display_Key" xml:space="preserve">
+    <value>Custom Color</value>
+    <comment>Display name for the custom color property</comment>
+  </data>
+  <data name="Custom_Color_Desc_Key" xml:space="preserve">
+    <value>Custom color theme for the KPI card (red, green, blue, orange, purple, or leave blank for default)</value>
+    <comment>Description for the custom color property</comment>
+  </data>
+  <data name="Format_Number" xml:space="preserve">
+    <value>Number</value>
+    <comment>Format option for number</comment>
+  </data>
+  <data name="Format_Currency" xml:space="preserve">
+    <value>Currency</value>
+    <comment>Format option for currency</comment>
+  </data>
+  <data name="Format_Percentage" xml:space="preserve">
+    <value>Percentage</value>
+    <comment>Format option for percentage</comment>
+  </data>
+  <data name="Background_Style_Display_Key" xml:space="preserve">
+    <value>Background Style</value>
+    <comment>Display name for the background style property</comment>
+  </data>
+  <data name="Background_Style_Desc_Key" xml:space="preserve">
+    <value>Choose the background appearance (gradient, white, or clear)</value>
+    <comment>Description for the background style property</comment>
+  </data>
+  <data name="Style_Gradient" xml:space="preserve">
+    <value>Gradient</value>
+    <comment>Background style option for gradient</comment>
+  </data>
+  <data name="Style_White" xml:space="preserve">
+    <value>White</value>
+    <comment>Background style option for white</comment>
+  </data>
+  <data name="Style_Clear" xml:space="preserve">
+    <value>Clear</value>
+    <comment>Background style option for clear/transparent</comment>
+  </data>
+  <data name="Gradient_Start_Color_Display_Key" xml:space="preserve">
+    <value>Gradient Start Color</value>
+    <comment>Display name for the gradient start color property</comment>
+  </data>
+  <data name="Gradient_Start_Color_Desc_Key" xml:space="preserve">
+    <value>Set the starting color for the gradient (e.g., #FF5722, red, rgb(255,87,34))</value>
+    <comment>Description for the gradient start color property</comment>
+  </data>
+  <data name="Gradient_End_Color_Display_Key" xml:space="preserve">
+    <value>Gradient End Color</value>
+    <comment>Display name for the gradient end color property</comment>
+  </data>
+  <data name="Gradient_End_Color_Desc_Key" xml:space="preserve">
+    <value>Set the ending color for the gradient (e.g., #2196F3, blue, rgb(33,150,243))</value>
+    <comment>Description for the gradient end color property</comment>
+  </data>
+  <data name="SingleValueKpiCard" xml:space="preserve">
+    <value>Single Value KPI Card</value>
+    <comment>Display name of the Single Value KPI Card control</comment>
+  </data>
+  <data name="SingleValueKpiCard description" xml:space="preserve">
+    <value>Professional single-metric KPI display with trend indicators, multiple formats, and custom styling</value>
+    <comment>Description of the Single Value KPI Card control</comment>
+  </data>
+  <data name="Card_Height_Display_Key" xml:space="preserve">
+    <value>Card Height</value>
+  </data>
+  <data name="Card_Height_Desc_Key" xml:space="preserve">
+    <value>Minimum height of the card in pixels (default: 280)</value>
+  </data>
+</root>

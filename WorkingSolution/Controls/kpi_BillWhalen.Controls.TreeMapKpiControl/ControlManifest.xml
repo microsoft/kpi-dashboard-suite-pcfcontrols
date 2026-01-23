@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest>
+  <control namespace="BillWhalen.Controls" constructor="TreeMapKpiControl" version="1.0.0" 
+           display-name-key="TreeMapKpiControl_Display_Key" 
+           description-key="TreeMapKpiControl_Desc_Key" 
+           control-type="standard"
+           preview-image="img/preview.png">
+           
+    <external-service-usage enabled="false" />
+    
+    <data-set name="dataSet" display-name-key="Dataset_Display_Key" 
+              description-key="Dataset_Desc_Key" />
+    
+    <property name="cardTitle" display-name-key="CardTitle_Display_Key" 
+              description-key="CardTitle_Desc_Key" of-type="SingleLine.Text" usage="input" required="false" default-value="TreeMap KPI" />
+              
+    <property name="colorScheme" display-name-key="ColorScheme_Display_Key" 
+              description-key="ColorScheme_Desc_Key" of-type="Enum" usage="input" required="false" default-value="microsoft">
+      <value name="microsoft" display-name-key="Microsoft_Display_Key">microsoft</value>
+      <value name="sequential" display-name-key="Sequential_Display_Key">sequential</value>
+      <value name="categorical" display-name-key="Categorical_Display_Key">categorical</value>
+    </property>
+    
+    <property name="showLabels" display-name-key="ShowLabels_Display_Key" 
+              description-key="ShowLabels_Desc_Key" of-type="TwoOptions" usage="input" required="false" default-value="true" />
+    
+    <property name="showValues" display-name-key="ShowValues_Display_Key" 
+              description-key="ShowValues_Desc_Key" of-type="TwoOptions" usage="input" required="false" default-value="true" />
+              
+    <property name="animationDuration" display-name-key="AnimationDuration_Display_Key" 
+              description-key="AnimationDuration_Desc_Key" of-type="Whole.None" usage="input" required="false" default-value="750" />
+              
+    <property name="paddingInner" display-name-key="PaddingInner_Display_Key" 
+              description-key="PaddingInner_Desc_Key" of-type="Whole.None" usage="input" required="false" default-value="2" />
+              
+    <property name="minTileSize" display-name-key="MinTileSize_Display_Key" 
+              description-key="MinTileSize_Desc_Key" of-type="Whole.None" usage="input" required="false" default-value="20" />
+
+    <resources>
+      <code path="index.ts" order="1" />
+      <css path="css/TreeMapKpiControl.css" order="1" />
+      <resx path="strings/TreeMapKpiControl.1033.resx" version="1.0.0" />
+    </resources>
+  </control>
+</manifest>

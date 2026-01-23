@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  
+  <!-- Control display names -->
+  <data name="EngagementScorecard" xml:space="preserve">
+    <value>Engagement Scorecard</value>
+  </data>
+  <data name="EngagementScorecard description" xml:space="preserve">
+    <value>A scorecard control displaying an engagement score calculated from three input metrics</value>
+  </data>
+  
+  <!-- Metric Value Properties -->
+  <data name="Metric1_Value_Display_Key" xml:space="preserve">
+    <value>Metric 1 Value</value>
+  </data>
+  <data name="Metric1_Value_Desc_Key" xml:space="preserve">
+    <value>Value for the first engagement metric</value>
+  </data>
+  <data name="Metric2_Value_Display_Key" xml:space="preserve">
+    <value>Metric 2 Value</value>
+  </data>
+  <data name="Metric2_Value_Desc_Key" xml:space="preserve">
+    <value>Value for the second engagement metric</value>
+  </data>
+  <data name="Metric3_Value_Display_Key" xml:space="preserve">
+    <value>Metric 3 Value</value>
+  </data>
+  <data name="Metric3_Value_Desc_Key" xml:space="preserve">
+    <value>Value for the third engagement metric</value>
+  </data>
+  
+  <!-- Metric Label Properties -->
+  <data name="Metric1_Label_Display_Key" xml:space="preserve">
+    <value>Metric 1 Label</value>
+  </data>
+  <data name="Metric1_Label_Desc_Key" xml:space="preserve">
+    <value>Display label for the first metric</value>
+  </data>
+  <data name="Metric2_Label_Display_Key" xml:space="preserve">
+    <value>Metric 2 Label</value>
+  </data>
+  <data name="Metric2_Label_Desc_Key" xml:space="preserve">
+    <value>Display label for the second metric</value>
+  </data>
+  <data name="Metric3_Label_Display_Key" xml:space="preserve">
+    <value>Metric 3 Label</value>
+  </data>
+  <data name="Metric3_Label_Desc_Key" xml:space="preserve">
+    <value>Display label for the third metric</value>
+  </data>
+  
+  <!-- Scoring Properties -->
+  <data name="Scoring_Method_Display_Key" xml:space="preserve">
+    <value>Scoring Method</value>
+  </data>
+  <data name="Scoring_Method_Desc_Key" xml:space="preserve">
+    <value>Method used to calculate the engagement score</value>
+  </data>
+  <data name="Scoring_Weighted" xml:space="preserve">
+    <value>Weighted Average</value>
+  </data>
+  <data name="Scoring_Average" xml:space="preserve">
+    <value>Simple Average</value>
+  </data>
+  <data name="Scoring_Sum" xml:space="preserve">
+    <value>Sum Total</value>
+  </data>
+  
+  <!-- Weight Properties -->
+  <data name="Metric1_Weight_Display_Key" xml:space="preserve">
+    <value>Metric 1 Weight</value>
+  </data>
+  <data name="Metric1_Weight_Desc_Key" xml:space="preserve">
+    <value>Weight factor for first metric (0.0 to 1.0)</value>
+  </data>
+  <data name="Metric2_Weight_Display_Key" xml:space="preserve">
+    <value>Metric 2 Weight</value>
+  </data>
+  <data name="Metric2_Weight_Desc_Key" xml:space="preserve">
+    <value>Weight factor for second metric (0.0 to 1.0)</value>
+  </data>
+  <data name="Metric3_Weight_Display_Key" xml:space="preserve">
+    <value>Metric 3 Weight</value>
+  </data>
+  <data name="Metric3_Weight_Desc_Key" xml:space="preserve">
+    <value>Weight factor for third metric (0.0 to 1.0)</value>
+  </data>
+  
+  <!-- Display Properties -->
+  <data name="Scorecard_Title_Display_Key" xml:space="preserve">
+    <value>Scorecard Title</value>
+  </data>
+  <data name="Scorecard_Title_Desc_Key" xml:space="preserve">
+    <value>Title displayed at the top of the scorecard</value>
+  </data>
+  <data name="Score_Format_Display_Key" xml:space="preserve">
+    <value>Score Format</value>
+  </data>
+  <data name="Score_Format_Desc_Key" xml:space="preserve">
+    <value>Display format for the calculated score</value>
+  </data>
+  
+  <!-- Styling Properties -->
+  <data name="Color_Theme_Display_Key" xml:space="preserve">
+    <value>Color Theme</value>
+  </data>
+  <data name="Color_Theme_Desc_Key" xml:space="preserve">
+    <value>Color theme for the scorecard (blue, green, orange, purple, red)</value>
+  </data>
+  <data name="Background_Style_Display_Key" xml:space="preserve">
+    <value>Background Style</value>
+  </data>
+  <data name="Background_Style_Desc_Key" xml:space="preserve">
+    <value>Background style preference (gradient, white, clear)</value>
+  </data>
+  
+  <!-- Format Options -->
+  <data name="Format_Number" xml:space="preserve">
+    <value>Number</value>
+  </data>
+  <data name="Format_Percentage" xml:space="preserve">
+    <value>Percentage</value>
+  </data>
+  <data name="Style_Gradient" xml:space="preserve">
+    <value>Gradient</value>
+  </data>
+  <data name="Style_White" xml:space="preserve">
+    <value>White Background</value>
+  </data>
+  <data name="Style_Clear" xml:space="preserve">
+    <value>Clear Background</value>
+  </data>
+  <data name="Card_Height_Display_Key" xml:space="preserve">
+    <value>Card Height</value>
+  </data>
+  <data name="Card_Height_Desc_Key" xml:space="preserve">
+    <value>Minimum height of the card in pixels (default: 280)</value>
+  </data>
+  
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+</root>

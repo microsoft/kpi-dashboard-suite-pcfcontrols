@@ -1,0 +1,41 @@
+{
+  "packageName": "KPI Dashboard Suite",
+  "version": "6.1.0",
+  "publisher": "Bill Whalen",
+  "releaseDate": "2025-11-06",
+  "description": "Comprehensive KPI dashboard controls for Power Platform",
+  "controls": [
+    {
+      "name": "CircularKpiCard",
+      "displayName": "Circular KPI Card",
+      "description": "Modern circular progress indicators for KPI tracking",
+      "category": "Data Visualization"
+    },
+    {
+      "name": "TripleKpiCard", 
+      "displayName": "Triple KPI Card",
+      "description": "Horizontal layout showing three metrics side-by-side",
+      "category": "Data Visualization"
+    },
+    {
+      "name": "KpiStatControl",
+      "displayName": "KPI Stat Control", 
+      "description": "Statistical display with trend indicators",
+      "category": "Data Visualization"
+    }
+  ],
+  "compatibility": {
+    "powerApps": "Canvas and Model-driven apps",
+    "dynamics365": "All Dynamics 365 applications", 
+    "powerPages": "Power Pages sites",
+    "framework": "PCF 1.3.0+"
+  },
+  "features": [
+    "Responsive design",
+    "Brand customization",
+    "Multiple data formats",
+    "Animation effects",
+    "Accessibility compliant",
+    "Mobile optimized"
+  ]
+}
