@@ -6,6 +6,11 @@
         "EngagementScorecard",
         "OpportunitySummary",
         "PipelineAttainment",
-        "CircularKpiCard"
+        "CircularKpiCard",
+        "KpiStatControlDemo",
+        "TripleKpiCardDemo",
+        "EngagementScorecardDemo",
+        "OpportunitySummaryDemo",
+        "CircularKpiCardDemo"
     ]
 }

@@ -11,7 +11,7 @@
       <!-- Description of Cds Solution in language code -->
       <Description description="Complete suite of professional PCF controls for KPI dashboards: KPI statistics, communication summary, engagement scorecards, opportunity tracking, TreeMap visualization, and interactive D3.js controls (Bar Chart, Line Chart, Pie Chart) with enhanced styling and consistent heights" languagecode="1033" />
     </Descriptions>
-    <Version>6.0.1</Version>
+    <Version>6.5.0</Version>
     <!-- Solution Package Type: Unmanaged(0)/Managed(1)/Both(2)-->
     <Managed>0</Managed>
     <Publisher>
@@ -97,7 +97,13 @@
       <RootComponent type="66" schemaName="kpi_BillWhalen.Controls.OpportunitySummary" behavior="0" />
       <RootComponent type="66" schemaName="kpi_BillWhalen.Controls.PipelineAttainment" behavior="0" />
       <RootComponent type="66" schemaName="kpi_BillWhalen.Controls.TripleKpiCard" behavior="0" />
+      <RootComponent type="66" schemaName="kpi_BillWhalen.Controls.CircularKpiCard" behavior="0" />
     </RootComponents>
     <MissingDependencies />
   </SolutionManifest>
 </ImportExportXml>
+
+
+
+
+

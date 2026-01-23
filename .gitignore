@@ -45,3 +45,9 @@ Thumbs.db
 
 # PCF specific
 *.pcfproj.user
+
+# Demo controls (not for production)
+*Demo/
+*Demo.pcfproj
+democontrols.pcfconfig.json
+DemoControls.pcfproj

@@ -120,8 +120,8 @@ See [INSTALLATION.md](./INSTALLATION.md) for detailed instructions.
 
 1. **Clone** the repository:
    ```bash
-   git clone https://github.com/yourusername/pcf-kpi-dashboard-suite.git
-   cd pcf-kpi-dashboard-suite
+   git clone https://github.com/microsoft/kpi-dashboard-suite-pcfcontrols.git
+   cd kpi-dashboard-suite-pcfcontrols
    ```
 
 2. **Install** dependencies:
@@ -248,7 +248,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for development guidelines.
 ## 🏗️ Project Structure
 
 ```
-PCF-KPI-Dashboard-Suite/
+kpi-dashboard-suite-pcfcontrols/
 ├── CircularKpiCard/          # Circular progress KPI control
 ├── EngagementScorecard/       # Engagement scoring control
 ├── KpiStatControl/            # Single value KPI control
@@ -258,7 +258,7 @@ PCF-KPI-Dashboard-Suite/
 ├── TreeMapKpiControl/         # D3.js TreeMap control
 ├── WorkingSolution/           # Complete solution package structure
 ├── shared/                    # Shared resources and utilities
-├── create-complete-package.ps1  # Solution packaging script
+├── create-kpi-gallery-package.ps1  # Solution packaging script
 ├── CHANGELOG.md               # Version history
 ├── CONTRIBUTING.md            # Development guidelines
 ├── INSTALLATION.md            # Detailed installation guide
@@ -271,6 +271,7 @@ PCF-KPI-Dashboard-Suite/
 
 ### Prerequisites
 - **Node.js** v18 or later
+- **.NET 6.0 SDK** or later
 - **Power Apps CLI** (pac CLI)
 - **TypeScript** 5.x
 - **npm** or **yarn**

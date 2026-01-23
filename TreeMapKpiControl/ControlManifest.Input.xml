@@ -3,8 +3,7 @@
   <control namespace="BillWhalen.Controls" constructor="TreeMapKpiControl" version="1.0.0" 
            display-name-key="TreeMap KPI (D3)" 
            description-key="Hierarchical data visualization treemap powered by D3.js for KPI dashboards" 
-           control-type="standard"
-           preview-image="img/preview.png">
+           control-type="standard">
            
     <external-service-usage enabled="false" />
     

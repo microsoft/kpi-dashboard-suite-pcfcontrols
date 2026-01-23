@@ -18,13 +18,18 @@ By participating in this project, you are expected to uphold our commitment to p
 
 ### Development Setup
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/your-username/kpi-dashboard-suite.git
-   cd kpi-dashboard-suite
-   ```
+1. **Fork the repository first**
+   - Navigate to [https://github.com/microsoft/kpi-dashboard-suite-pcfcontrols](https://github.com/microsoft/kpi-dashboard-suite-pcfcontrols)
+   - Click the **Fork** button in the top-right corner to create your own copy
 
-2. **Install dependencies**
+2. **Clone your forked repository**
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/kpi-dashboard-suite-pcfcontrols.git
+   cd kpi-dashboard-suite-pcfcontrols
+   ```
+   > ⚠️ **Important**: Always fork first, then clone your fork. Do not clone the main repository directly.
+
+3. **Install dependencies**
    ```bash
    npm install
    ```
